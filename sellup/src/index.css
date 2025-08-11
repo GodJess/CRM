@@ -1,0 +1,17 @@
+body{
+  background-color: whitesmoke;
+  margin: 0;
+  font-family: "Neometric";
+}
+
+#root{
+  padding: 0px;
+  margin-top: 0px;
+  width: 90%;
+  max-width: 1400px;
+  height: 700px;
+  max-height: 1200px;
+  margin: auto;
+  min-width: 350px;
+  display: flex;
+}

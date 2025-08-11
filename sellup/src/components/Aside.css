@@ -1,0 +1,60 @@
+.asise-block{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.aside-header{
+    margin-top: 10px;
+    width: 100%;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.aside-logo{
+    width: 56px;
+    height: 56px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.aside-menu-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+}
+
+.menu-element{
+    width: 90%;
+    height: 40px;
+    background-color: none;
+    color: rgb(137, 137, 137);
+    border-bottom-left-radius: 8px;
+    border-top-left-radius: 8px;
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    transition: all .3s ease;
+}
+.menu-element:hover{
+    background-color: black;
+    color: white;
+}
+.menu-element:active{
+    background-color: black;
+    color: white;
+}
+
+.menu-element:first-child{
+    margin-top: 0px;
+}
+.element-icon{
+    font-size: 25px;
+    margin-left: 20px;
+}
