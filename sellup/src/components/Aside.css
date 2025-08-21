@@ -58,3 +58,8 @@
     font-size: 25px;
     margin-left: 20px;
 }
+
+.menu-element.active {
+    background-color: black;
+    color: white;
+}

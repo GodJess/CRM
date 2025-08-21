@@ -1,0 +1,17 @@
+
+
+@media screen  and (max-width: 1000px){
+    .app-name-block{
+        transform: scale(0);
+        width: 0px;
+    }
+    .user-block-info{
+        width: 80px;
+        min-width: 80px;
+    }
+    .user-info{
+        transform: scale(0);
+        width: 0px;
+    }
+
+}

@@ -1,0 +1,337 @@
+/* Основные стили */
+.email-inbox {
+  width: 100%;
+  display: flex;
+  height: 100%;
+  background: #161717;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Боковая панель */
+.email-sidebar {
+  width: 250px;
+  background: #1a1b1b;
+  padding: 20px;
+  border-right: 1px solid #2a2b2b;
+}
+
+.sidebar-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 30px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.mail-icon {
+  font-size: 1.4rem;
+}
+
+.folders {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.folder-btn {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  background: transparent;
+  border: none;
+  border-radius: 6px;
+  color: #e0e0e0;
+  cursor: pointer;
+  transition: all 0.3s;
+  text-align: left;
+  position: relative;
+}
+
+.folder-btn:hover {
+  background: #2a2b2b;
+}
+
+.folder-btn.active {
+  background: #2a2b2b;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+.unread-count {
+  margin-left: auto;
+  background: #5654df;
+  color: white;
+  border-radius: 12px;
+  padding: 2px 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/* Основная область */
+.email-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #161717;
+}
+
+.search-panel {
+  padding: 20px;
+  border-bottom: 1px solid #2a2b2b;
+}
+
+.search-box {
+  position: relative;
+  display: flex;
+  align-items: center;
+  max-width: 400px;
+}
+
+.search-box input {
+  flex: 1;
+  padding: 12px 15px 12px 40px;
+  background: #2a2b2b;
+  border: 1px solid #3a3b3b;
+  border-radius: 8px;
+  color: #e0e0e0;
+  font-size: 1rem;
+}
+
+.search-box input:focus {
+  outline: none;
+  border-color: #5654df;
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  color: #8a8a8a;
+}
+
+.refresh-btn {
+  margin-left: 10px;
+  padding: 10px;
+  background: #2a2b2b;
+  border: 1px solid #3a3b3b;
+  border-radius: 6px;
+  color: #8a8a8a;
+  cursor: pointer;
+}
+
+.refresh-btn:hover {
+  background: #3a3b3b;
+}
+
+/* Список писем */
+.emails-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: 0 20px;
+}
+
+.email-item {
+  padding: 20px;
+  border-bottom: 1px solid #2a2b2b;
+  cursor: pointer;
+  transition: all 0.3s;
+  border-radius: 8px;
+  margin: 5px 0;
+}
+
+.email-item:hover {
+  background: #2a2b2b;
+}
+
+.email-item.selected {
+  background: #2a2b2b;
+  border-left: 3px solid #5654df;
+}
+
+.email-item.unread {
+  background: rgba(86, 84, 223, 0.05);
+}
+
+.email-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.email-sender {
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.email-date {
+  font-size: 0.9rem;
+  color: #8a8a8a;
+}
+
+.email-subject {
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.star-icon {
+  color: #8a8a8a;
+}
+
+.star-icon.starred {
+  color: #ffc107;
+}
+
+.email-preview {
+  color: #8a8a8a;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin-bottom: 8px;
+}
+
+.email-attachments {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #5654df;
+  font-size: 0.8rem;
+}
+
+.no-emails {
+  padding: 40px;
+  text-align: center;
+  color: #8a8a8a;
+  font-size: 1.1rem;
+}
+
+/* Область просмотра письма */
+.email-view {
+  width: 600px;
+  background: #1a1b1b;
+  border-left: 1px solid #2a2b2b;
+  padding: 20px;
+  overflow-y: auto;
+}
+
+.email-view-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid #2a2b2b;
+}
+
+.email-view-header h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 1.4rem;
+}
+
+.close-view {
+  background: transparent;
+  border: none;
+  color: #8a8a8a;
+  font-size: 1.5rem;
+  cursor: pointer;
+  padding: 5px;
+}
+
+.close-view:hover {
+  color: #ffffff;
+}
+
+.email-details {
+  margin-bottom: 25px;
+  padding: 15px;
+  background: #2a2b2b;
+  border-radius: 8px;
+}
+
+.detail-row {
+  margin-bottom: 8px;
+  font-size: 0.9rem;
+}
+
+.detail-row:last-child {
+  margin-bottom: 0;
+}
+
+.detail-row strong {
+  color: #ffffff;
+}
+
+.email-content {
+  line-height: 1.6;
+  color: #e0e0e0;
+  margin-bottom: 25px;
+  white-space: pre-wrap;
+}
+
+.email-attachments-view {
+  border-top: 1px solid #2a2b2b;
+  padding-top: 20px;
+}
+
+.email-attachments-view h3 {
+  margin: 0 0 15px 0;
+  color: #ffffff;
+  font-size: 1.1rem;
+}
+
+.attachments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.attachment-item {
+  padding: 10px;
+  background: #2a2b2b;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #5654df;
+  font-size: 0.9rem;
+}
+
+/* Адаптивность */
+@media (max-width: 1200px) {
+  .email-view {
+    width: 400px;
+  }
+}
+
+@media (max-width: 768px) {
+  .email-sidebar {
+    width: 60px;
+    padding: 15px 10px;
+  }
+  
+  .sidebar-header span,
+  .folder-btn span {
+    display: none;
+  }
+  
+  .folder-btn {
+    justify-content: center;
+    padding: 12px;
+  }
+  
+  .email-view {
+    position: fixed;
+    top: 0;
+    right: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 100;
+  }
+}

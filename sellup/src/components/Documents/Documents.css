@@ -1,0 +1,246 @@
+/* Main container */
+.documents-container {
+  padding: 2rem;
+  width: 100%;
+  background: #161717;
+  border-radius: 12px;
+  color: #e0e0e0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Header styles */
+.documents-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 2rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #2a2b2b;
+}
+
+.documents-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+  font-size: 1.8rem;
+  color: #ffffff;
+}
+
+/* Search and actions */
+.documents-actions {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.search-bar {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.search-bar input {
+  padding: 10px 15px 10px 40px;
+  background: #2a2b2b;
+  border: 1px solid #3a3b3b;
+  border-radius: 8px;
+  color: #e0e0e0;
+  width: 250px;
+  font-size: 1rem;
+}
+
+.search-bar input:focus {
+  outline: none;
+  border-color: #5654df;
+}
+
+.search-icon {
+  position: absolute;
+  left: 15px;
+  color: #6c757d;
+}
+
+.upload-btn {
+  padding: 10px 20px;
+  background: #5654df;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.upload-btn:hover {
+  background: #4846d1;
+}
+
+/* Categories tabs */
+.documents-categories {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  padding: 10px 20px;
+  background: #2a2b2b;
+  border: none;
+  border-radius: 8px;
+  color: #aaa;
+  cursor: pointer;
+  transition: all 0.3s;
+  font-weight: 500;
+}
+
+.category-btn:hover {
+  background: #3a3b3b;
+}
+
+.category-btn.active {
+  background: #5654df;
+  color: #fff;
+}
+
+/* Documents list */
+.documents-list {
+  background: #2a2b2b;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 2rem;
+  border: 1px solid #3a3b3b;
+}
+
+.documents-list-header {
+  display: flex;
+  padding: 15px 20px;
+  background: #222323;
+  font-weight: 600;
+  color: #8a8a8a;
+  border-bottom: 1px solid #3a3b3b;
+}
+
+.header-col {
+  flex: 1;
+  padding: 0 10px;
+}
+
+.header-col.name { flex: 3; }
+.header-col.actions { flex: 0.8; text-align: right; }
+
+/* Document items */
+.document-item {
+  display: flex;
+  padding: 15px 20px;
+  align-items: center;
+  border-bottom: 1px solid #3a3b3b;
+  transition: background 0.3s;
+}
+
+.document-item:hover {
+  background: #333434;
+}
+
+.document-col {
+  flex: 1;
+  padding: 0 10px;
+}
+
+.document-col.name {
+  flex: 3;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.file-icon {
+  color: #5654df;
+  font-size: 1.2rem;
+}
+
+.doc-type {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.doc-type.invoices { background: rgba(86, 84, 223, 0.2); color: #5654df; }
+.doc-type.receipts { background: rgba(75, 192, 192, 0.2); color: #4bc0c0; }
+.doc-type.reports { background: rgba(255, 159, 64, 0.2); color: #ff9f40; }
+.doc-type.tables { background: rgba(54, 162, 235, 0.2); color: #36a2eb; }
+.doc-type.contracts { background: rgba(153, 102, 255, 0.2); color: #9966ff; }
+
+/* Action buttons */
+.download-btn {
+  padding: 8px 15px;
+  background: rgba(86, 84, 223, 0.2);
+  color: #5654df;
+  border: none;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.download-btn:hover {
+  background: rgba(86, 84, 223, 0.4);
+}
+
+.print-btn {
+  padding: 8px;
+  background: rgba(108, 117, 125, 0.2);
+  color: #6c757d;
+  border: none;
+  border-radius: 6px;
+  margin-left: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.print-btn:hover {
+  background: rgba(108, 117, 125, 0.4);
+}
+
+/* No documents */
+.no-documents {
+  padding: 40px;
+  text-align: center;
+  color: #8a8a8a;
+  font-size: 1.1rem;
+}
+
+/* Statistics cards */
+.documents-stats {
+  display: flex;
+  gap: 20px;
+}
+
+.stat-card {
+  flex: 1;
+  background: #2a2b2b;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid #3a3b3b;
+}
+
+.stat-card h3 {
+  margin: 0 0 10px 0;
+  color: #8a8a8a;
+  font-size: 1rem;
+}
+
+.stat-card p {
+  margin: 0;
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: #ffffff;
+}

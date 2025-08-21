@@ -53,6 +53,7 @@
 .component-statistic{
   width: 25%;
   height: 100%;
+  min-width: 300px;
   display: flex;
   justify-content: flex-end;
   align-items: center;
